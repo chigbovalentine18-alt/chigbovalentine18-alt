@@ -40,3 +40,5 @@ Digital Forensics
 ## 🤝Connect With Me  
 - Email: chigbovalentine18@gmail.com
 - Whatsapp: +234 816 312 9238
+##
+⚡ “The quieter you become, the more you are able to hear.”
