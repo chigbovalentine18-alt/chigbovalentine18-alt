@@ -8,11 +8,15 @@ i enjoy building practical cybersecurity projects that demonstrate real world sk
 - Digital Forensic
 - OSINT 
 - Threat Hunting 
-## Project 
-## Project           |   Description                                                    |   Repository    
-OSINT Investigation     Conducted an OSINT investigation on a target system                Coming Soon
-Log Analysis            Analysed IIS and windows event logs to identify attack             Coming Soon
-Digital Forensics       
+## Projects 
+## Project                 |   Description                                                                                       |  Repository    
+OSINT Investigation         Conducted an OSINT investigation on a target system                                                      Coming Soon
+Log Analysis                Analysed IIS and windows event logs to identify attack                                                   Coming Soon
+Digital Forensics           Conducted a deep-dive forensic investigation on a compromised Windows system.                            Coming soon 
+Malware Analysis            Performed static and dynamic analysis on a malicious file to safely identify its behavior.               Coming Soon
+Vulnerability Assessment    Executed automated and manual vulnerability scans on a target network infrastructure.                    Coming Soon
+Threat Hunting              Proactively searched through network environments to detect sophisticated, hidden malicious activities.     
+Penetration Testing         Simulated a full-scale cyberattack on a target network to identify exploitable weaknesses
 ## Skills 
 ### Operating Systems 
 - Windows
