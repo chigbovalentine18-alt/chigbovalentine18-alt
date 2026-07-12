@@ -12,6 +12,7 @@ i enjoy building practical cybersecurity projects that demonstrate real world sk
 ## Project           |   Description                                                    |   Repository    
 OSINT Investigation     Conducted an OSINT investigation on a target system                Coming Soon
 Log Analysis            Analysed IIS and windows event logs to identify attack             Coming Soon
+Digital Forensics       
 ## Skills 
 ### Operating Systems 
 - Windows
@@ -36,5 +37,6 @@ Log Analysis            Analysed IIS and windows event logs to identify attack  
 ## Education
 - Madonna University Nigeria Okija Anambra State
 - NIIT Port Harcourt: Cybersecurity Program
-## Contacts 
+## 🤝Connect With Me  
 - Email: chigbovalentine18@gmail.com
+- Whatsapp: +234 816 312 9238
