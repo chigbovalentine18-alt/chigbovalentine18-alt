@@ -9,15 +9,20 @@ i enjoy building practical cybersecurity projects that demonstrate real world sk
 - OSINT 
 - Threat Hunting 
 ## Projects 
+| Project | Description | Repository |
+|----------|-------------|---------- |
+| OSINT Investigation | Conducted an open-source intelligence (OSINT) investigation to collect, analyze, and correlate publicly available information for digital footprint analysis. | 
+| Log Analysis Lab | Analyzed IDS alerts and Windows Event Logs to identify, investigate, and map cyber attack activity using security monitoring techniques. | 
+| Malware Analysis | Performed static and dynamic malware analysis to identify malicious behavior, indicators of compromise (IOCs), and potential threats. | 
+| Digital Forensics | Conducted a forensic investigation of a compromised USB drive, including evidence acquisition, file recovery, timeline analysis, and reporting. | 
+| Vulnerability Assessment | Performed vulnerability scanning and security assessment of a target environment, identifying risks and recommending remediation measures. | Coming Soon |
+| SIEM | Monitored, analyzed, and investigated security events using Security Information and Event Management (SIEM) solutions to detect threats, correlate logs, and support incident response. | Coming Soon |
+| Cryptography | Applied encryption, hashing, digital signatures, and key management techniques to ensure data confidentiality, integrity, and authenticity. | Coming Soon |
+| Penetration Testing | Simulated a penetration test to identify security vulnerabilities, assess risks, and provide remediation recommendations. | Coming Soon |
+| Digital Forensics CTF Case | Conducted a complete digital forensic examination of the `cartel.img` forensic image, including evidence integrity verification, file system analysis, deleted file recovery, artifact analysis, and timeline reconstruction. | Coming Soon |
+| Firewall Engineering | Designed, configured, and managed firewall security policies to control network traffic, enforce access control, monitor threats, and strengthen network security through rule management and traffic filtering. | Coming Soon |
+---
 
-## Project                 |   Description                                                                                       |  Repository    
-OSINT Investigation         Conducted an OSINT investigation on a target system                                                      Coming Soon
-Log Analysis                Analysed IIS and windows event logs to identify attack                                                   Coming Soon
-Digital Forensics           Conducted a deep-dive forensic investigation on a compromised Windows system.                            Coming soon 
-Malware Analysis            Performed static and dynamic analysis on a malicious file to safely identify its behavior.               Coming Soon
-Vulnerability Assessment    Executed automated and manual vulnerability scans on a target network infrastructure.                    Coming Soon
-Threat Hunting              Proactively searched through network environments to detect sophisticated, hidden malicious activities.     
-Penetration Testing         Simulated a full-scale cyberattack on a target network to identify exploitable weaknesses
 ## Skills 
 ### Operating Systems 
 - Windows
